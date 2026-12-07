@@ -5,8 +5,8 @@ import sys
 
 
 def main() -> int:
-    with open("entry.txt", encoding="utf-8") as f:
-        sys.stdout.write(f.read())
+    with open("entry.txt", "rb") as f:
+        sys.stdout.buffer.write(f.read())
     return 0
 
 
