@@ -1,0 +1,1 @@
+I asked my AI agent for a one-line summary. It apologized twice, cited three papers that don't exist, and spent six paragraphs explaining the summary was already done.
